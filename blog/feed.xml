@@ -6,7 +6,15 @@
     <atom:link href="https://bumavit.com.br/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Insights sobre desenvolvimento web, SEO, performance e geração de leads.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 22 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>O que o cliente pergunta no WhatsApp e o site devia dizer</title>
+      <link>https://bumavit.com.br/blog/cliente-pergunta-no-whatsapp/</link>
+      <guid>https://bumavit.com.br/blog/cliente-pergunta-no-whatsapp/</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A pergunta que o cliente repete no WhatsApp mostra o que falta no seu site. Cinco testes no celular para achar e arrumar, sem ferramenta paga.</description>
+      <category>Negócios</category>
+    </item>
     <item>
       <title>Seu site está pronto para 2027? Cinco sinais de que não</title>
       <link>https://bumavit.com.br/blog/site-pronto-para-2027/</link>
